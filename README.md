@@ -5,6 +5,7 @@ A fast, **vibecoded** Rust CLI that recursively scans local Git repositories und
 - **Global written LOC** per week, month, and year (`loc_{weekly,monthly,yearly}.svg`)
 - **Written LOC by file extension** per week, month, and year (`loc_by_ext_{weekly,monthly,yearly}.svg`)
 - **Commit count** per week, month, and year (`commits_{weekly,monthly,yearly}.svg`)
+- **Merged GitHub PRs** *(optional, via `--merged-prs` and `gh api`)* per month and year (`prs_{monthly,yearly}.svg`)
 
 See [PERSONAL_EXAMPLE.md](./PERSONAL_EXAMPLE.md) for a real-world output with all 9 charts and analysis.
 
@@ -19,6 +20,9 @@ cargo run --release -- ~/Projects -o ./my-stats --report --json
 
 # Match multiple emails, names, or GitHub noreply addresses
 cargo run --release -- --email work@company.com --github-user myhandle
+
+# Include monthly & yearly merged PR charts via GitHub CLI (`gh api`)
+cargo run --release -- --merged-prs
 
 # Exclude extra extensions or directories
 cargo run --release -- --exclude-ext html --exclude-dir archive

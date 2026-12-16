@@ -4,6 +4,7 @@ use chrono::{DateTime, Datelike, Duration, IsoWeek, NaiveDate, Utc};
 use serde::Serialize;
 
 use crate::git::CommitRecord;
+use crate::github::PrStats;
 
 #[derive(Debug, Clone, Serialize)]
 pub struct TimeSeries {
@@ -54,6 +55,8 @@ pub struct AggregatedStats {
     pub commits_weekly: TimeSeries,
     pub commits_monthly: TimeSeries,
     pub commits_yearly: TimeSeries,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub merged_prs: Option<PrStats>,
 }
 
 #[derive(Default)]
@@ -215,6 +218,7 @@ pub fn aggregate(
         commits_weekly,
         commits_monthly,
         commits_yearly,
+        merged_prs: None,
     }
 }
 

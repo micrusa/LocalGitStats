@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-label="Commits per Week" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
   <rect x="0.5" y="0.5" width="1119.0" height="429.0" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
   <text x="28" y="34" font-size="18" font-weight="700" fill="#0f172a">Commits per Week</text>
-  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 5,571 total commits across 65 repos</text>
+  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 5,576 total commits across 65 repos</text>
   <line x1="78.0" y1="372.00" x2="1092.0" y2="372.00" stroke="#cbd5e1" stroke-width="1"/>
   <text x="68.0" y="376.00" text-anchor="end" font-size="11" fill="#64748b">0</text>
   <line x1="78.0" y1="312.40" x2="1092.0" y2="312.40" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
@@ -250,7 +250,7 @@
   <rect x="1080.71" y="298.10" width="2.30" height="73.90" rx="0.0" fill="#0d9488"><title>2026-W48: 31</title></rect>
   <rect x="1083.61" y="274.26" width="2.30" height="97.74" rx="0.0" fill="#0d9488"><title>2026-W49: 41</title></rect>
   <rect x="1086.51" y="231.34" width="2.30" height="140.66" rx="0.0" fill="#0d9488"><title>2026-W50: 59</title></rect>
-  <rect x="1089.40" y="255.18" width="2.30" height="116.82" rx="0.0" fill="#0d9488"><title>2026-W51: 49</title></rect>
+  <rect x="1089.40" y="243.26" width="2.30" height="128.74" rx="0.0" fill="#0d9488"><title>2026-W51: 54</title></rect>
   <line x1="79.45" y1="372.0" x2="79.45" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
   <text x="79.45" y="393.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">2020</text>
   <line x1="192.44" y1="372.0" x2="192.44" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
