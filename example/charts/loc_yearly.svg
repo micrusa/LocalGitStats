@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-label="Written LOC per Year" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
   <rect x="0.5" y="0.5" width="1119.0" height="429.0" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
   <text x="28" y="34" font-size="18" font-weight="700" fill="#0f172a">Written LOC per Year</text>
-  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 823,187 total written LOC across 65 repos</text>
+  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 825,894 total written LOC across 65 repos</text>
   <line x1="78.0" y1="372.00" x2="1092.0" y2="372.00" stroke="#cbd5e1" stroke-width="1"/>
   <text x="68.0" y="376.00" text-anchor="end" font-size="11" fill="#64748b">0</text>
   <line x1="78.0" y1="297.50" x2="1092.0" y2="297.50" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
@@ -25,8 +25,8 @@
   <text x="729.86" y="289.12" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">103k</text>
   <rect x="811.29" y="176.42" width="126.86" height="195.58" rx="3.0" fill="#2563eb"><title>2025: 262,520</title></rect>
   <text x="874.71" y="170.42" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">263k</text>
-  <rect x="956.14" y="105.50" width="126.86" height="266.50" rx="3.0" fill="#2563eb"><title>2026: 357,714</title></rect>
-  <text x="1019.57" y="99.50" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">358k</text>
+  <rect x="956.14" y="103.49" width="126.86" height="268.51" rx="3.0" fill="#2563eb"><title>2026: 360,421</title></rect>
+  <text x="1019.57" y="97.49" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">360k</text>
   <line x1="150.43" y1="372.0" x2="150.43" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
   <text x="150.43" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2020</text>
   <line x1="295.29" y1="372.0" x2="295.29" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
