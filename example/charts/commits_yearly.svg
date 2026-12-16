@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-label="Commits per Year" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <rect x="0.5" y="0.5" width="1119.0" height="429.0" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="34" font-size="18" font-weight="700" fill="#0f172a">Commits per Year</text>
+  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 5,570 total commits across 64 repos</text>
+  <line x1="78.0" y1="372.00" x2="1092.0" y2="372.00" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="68.0" y="376.00" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="78.0" y1="297.50" x2="1092.0" y2="297.50" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="301.50" text-anchor="end" font-size="11" fill="#64748b">500</text>
+  <line x1="78.0" y1="223.00" x2="1092.0" y2="223.00" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="227.00" text-anchor="end" font-size="11" fill="#64748b">1.0k</text>
+  <line x1="78.0" y1="148.50" x2="1092.0" y2="148.50" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="152.50" text-anchor="end" font-size="11" fill="#64748b">1.5k</text>
+  <line x1="78.0" y1="74.00" x2="1092.0" y2="74.00" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="78.00" text-anchor="end" font-size="11" fill="#64748b">2.0k</text>
+  <text x="18" y="223.0" text-anchor="middle" font-size="11" font-weight="600" fill="#64748b" transform="rotate(-90 18 223.0)">Commits</text>
+  <rect x="87.00" y="258.01" width="126.86" height="113.98" rx="3.0" fill="#0d9488"><title>2020: 765</title></rect>
+  <text x="150.43" y="252.01" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">765</text>
+  <rect x="231.86" y="321.79" width="126.86" height="50.21" rx="3.0" fill="#0d9488"><title>2021: 337</title></rect>
+  <text x="295.29" y="315.79" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">337</text>
+  <rect x="376.71" y="355.01" width="126.86" height="16.99" rx="3.0" fill="#0d9488"><title>2022: 114</title></rect>
+  <text x="440.14" y="349.01" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">114</text>
+  <rect x="521.57" y="317.62" width="126.86" height="54.38" rx="3.0" fill="#0d9488"><title>2023: 365</title></rect>
+  <text x="585.00" y="311.62" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">365</text>
+  <rect x="666.43" y="279.32" width="126.86" height="92.68" rx="3.0" fill="#0d9488"><title>2024: 622</title></rect>
+  <text x="729.86" y="273.32" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">622</text>
+  <rect x="811.29" y="141.20" width="126.86" height="230.80" rx="3.0" fill="#0d9488"><title>2025: 1,549</title></rect>
+  <text x="874.71" y="135.20" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">1.5k</text>
+  <rect x="956.14" y="101.12" width="126.86" height="270.88" rx="3.0" fill="#0d9488"><title>2026: 1,818</title></rect>
+  <text x="1019.57" y="95.12" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">1.8k</text>
+  <line x1="150.43" y1="372.0" x2="150.43" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="150.43" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2020</text>
+  <line x1="295.29" y1="372.0" x2="295.29" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="295.29" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2021</text>
+  <line x1="440.14" y1="372.0" x2="440.14" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="440.14" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2022</text>
+  <line x1="585.00" y1="372.0" x2="585.00" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="585.00" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2023</text>
+  <line x1="729.86" y1="372.0" x2="729.86" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="729.86" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2024</text>
+  <line x1="874.71" y1="372.0" x2="874.71" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="874.71" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2025</text>
+  <line x1="1019.57" y1="372.0" x2="1019.57" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="1019.57" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2026</text>
+</svg>

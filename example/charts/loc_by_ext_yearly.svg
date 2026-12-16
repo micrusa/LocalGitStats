@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 496" width="1120" height="496" role="img" aria-label="Written LOC by Extension per Year" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <rect x="0.5" y="0.5" width="1119.0" height="495.0" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="34" font-size="18" font-weight="700" fill="#0f172a">Written LOC by Extension per Year</text>
+  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 1,125,786 total written LOC across 64 repos</text>
+  <line x1="78.0" y1="378.00" x2="1092.0" y2="378.00" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="68.0" y="382.00" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="78.0" y1="302.00" x2="1092.0" y2="302.00" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="306.00" text-anchor="end" font-size="11" fill="#64748b">100k</text>
+  <line x1="78.0" y1="226.00" x2="1092.0" y2="226.00" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="230.00" text-anchor="end" font-size="11" fill="#64748b">200k</text>
+  <line x1="78.0" y1="150.00" x2="1092.0" y2="150.00" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="154.00" text-anchor="end" font-size="11" fill="#64748b">300k</text>
+  <line x1="78.0" y1="74.00" x2="1092.0" y2="74.00" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="78.00" text-anchor="end" font-size="11" fill="#64748b">400k</text>
+  <text x="18" y="226.0" text-anchor="middle" font-size="11" font-weight="600" fill="#64748b" transform="rotate(-90 18 226.0)">Written LOC</text>
+  <rect x="87.00" y="363.30" width="126.86" height="14.70" fill="#ea580c"><title>2020 • .java: 19,347 LOC</title></rect>
+  <rect x="87.00" y="363.29" width="126.86" height="0.80" fill="#9333ea"><title>2020 • .kt: 10 LOC</title></rect>
+  <rect x="87.00" y="363.22" width="126.86" height="0.80" fill="#e11d48"><title>2020 • .md: 85 LOC</title></rect>
+  <rect x="87.00" y="363.04" width="126.86" height="0.80" fill="#0891b2"><title>2020 • .json: 247 LOC</title></rect>
+  <rect x="87.00" y="355.52" width="126.86" height="7.51" fill="#94a3b8"><title>2020 • Other: 9,888 LOC</title></rect>
+  <rect x="231.86" y="364.76" width="126.86" height="13.24" fill="#ea580c"><title>2021 • .java: 17,423 LOC</title></rect>
+  <rect x="231.86" y="364.42" width="126.86" height="0.80" fill="#9333ea"><title>2021 • .kt: 444 LOC</title></rect>
+  <rect x="231.86" y="364.42" width="126.86" height="0.80" fill="#e11d48"><title>2021 • .md: 1 LOC</title></rect>
+  <rect x="231.86" y="363.75" width="126.86" height="0.80" fill="#0891b2"><title>2021 • .json: 885 LOC</title></rect>
+  <rect x="231.86" y="361.48" width="126.86" height="2.27" fill="#94a3b8"><title>2021 • Other: 2,990 LOC</title></rect>
+  <rect x="376.71" y="376.94" width="126.86" height="1.06" fill="#2563eb"><title>2022 • .html: 1,399 LOC</title></rect>
+  <rect x="376.71" y="368.89" width="126.86" height="8.05" fill="#ea580c"><title>2022 • .java: 10,589 LOC</title></rect>
+  <rect x="376.71" y="368.88" width="126.86" height="0.80" fill="#e11d48"><title>2022 • .md: 8 LOC</title></rect>
+  <rect x="376.71" y="368.87" width="126.86" height="0.80" fill="#0891b2"><title>2022 • .json: 17 LOC</title></rect>
+  <rect x="376.71" y="368.34" width="126.86" height="0.80" fill="#94a3b8"><title>2022 • Other: 697 LOC</title></rect>
+  <rect x="521.57" y="377.19" width="126.86" height="0.81" fill="#2563eb"><title>2023 • .html: 1,071 LOC</title></rect>
+  <rect x="521.57" y="368.17" width="126.86" height="9.01" fill="#ea580c"><title>2023 • .java: 11,858 LOC</title></rect>
+  <rect x="521.57" y="355.49" width="126.86" height="12.68" fill="#16a34a"><title>2023 • .dart: 16,686 LOC</title></rect>
+  <rect x="521.57" y="355.47" width="126.86" height="0.80" fill="#9333ea"><title>2023 • .kt: 36 LOC</title></rect>
+  <rect x="521.57" y="355.42" width="126.86" height="0.80" fill="#e11d48"><title>2023 • .md: 64 LOC</title></rect>
+  <rect x="521.57" y="354.56" width="126.86" height="0.86" fill="#0891b2"><title>2023 • .json: 1,126 LOC</title></rect>
+  <rect x="521.57" y="348.97" width="126.86" height="5.59" fill="#94a3b8"><title>2023 • Other: 7,359 LOC</title></rect>
+  <rect x="666.43" y="167.87" width="126.86" height="210.13" fill="#2563eb"><title>2024 • .html: 276,491 LOC</title></rect>
+  <rect x="666.43" y="163.52" width="126.86" height="4.35" fill="#ea580c"><title>2024 • .java: 5,721 LOC</title></rect>
+  <rect x="666.43" y="147.25" width="126.86" height="16.27" fill="#16a34a"><title>2024 • .dart: 21,407 LOC</title></rect>
+  <rect x="666.43" y="142.87" width="126.86" height="4.38" fill="#9333ea"><title>2024 • .kt: 5,760 LOC</title></rect>
+  <rect x="666.43" y="118.14" width="126.86" height="24.73" fill="#e11d48"><title>2024 • .md: 32,536 LOC</title></rect>
+  <rect x="666.43" y="115.26" width="126.86" height="2.89" fill="#0891b2"><title>2024 • .json: 3,800 LOC</title></rect>
+  <rect x="666.43" y="89.42" width="126.86" height="25.83" fill="#94a3b8"><title>2024 • Other: 33,991 LOC</title></rect>
+  <rect x="811.29" y="377.81" width="126.86" height="0.80" fill="#2563eb"><title>2025 • .html: 256 LOC</title></rect>
+  <rect x="811.29" y="255.32" width="126.86" height="122.49" fill="#ea580c"><title>2025 • .java: 161,167 LOC</title></rect>
+  <rect x="811.29" y="221.45" width="126.86" height="33.87" fill="#16a34a"><title>2025 • .dart: 44,563 LOC</title></rect>
+  <rect x="811.29" y="210.59" width="126.86" height="10.86" fill="#9333ea"><title>2025 • .kt: 14,296 LOC</title></rect>
+  <rect x="811.29" y="203.03" width="126.86" height="7.56" fill="#e11d48"><title>2025 • .md: 9,947 LOC</title></rect>
+  <rect x="811.29" y="196.90" width="126.86" height="6.12" fill="#0891b2"><title>2025 • .json: 8,055 LOC</title></rect>
+  <rect x="811.29" y="195.78" width="126.86" height="1.12" fill="#ca8a04"><title>2025 • .ts: 1,480 LOC</title></rect>
+  <rect x="811.29" y="195.42" width="126.86" height="0.80" fill="#4f46e5"><title>2025 • .tsx: 476 LOC</title></rect>
+  <rect x="811.29" y="178.29" width="126.86" height="17.13" fill="#94a3b8"><title>2025 • Other: 22,536 LOC</title></rect>
+  <rect x="956.14" y="358.50" width="126.86" height="19.50" fill="#2563eb"><title>2026 • .html: 25,659 LOC</title></rect>
+  <rect x="956.14" y="354.23" width="126.86" height="4.26" fill="#ea580c"><title>2026 • .java: 5,611 LOC</title></rect>
+  <rect x="956.14" y="277.13" width="126.86" height="77.10" fill="#16a34a"><title>2026 • .dart: 101,451 LOC</title></rect>
+  <rect x="956.14" y="235.74" width="126.86" height="41.39" fill="#9333ea"><title>2026 • .kt: 54,459 LOC</title></rect>
+  <rect x="956.14" y="225.05" width="126.86" height="10.69" fill="#e11d48"><title>2026 • .md: 14,067 LOC</title></rect>
+  <rect x="956.14" y="201.23" width="126.86" height="23.82" fill="#0891b2"><title>2026 • .json: 31,344 LOC</title></rect>
+  <rect x="956.14" y="177.17" width="126.86" height="24.07" fill="#ca8a04"><title>2026 • .ts: 31,665 LOC</title></rect>
+  <rect x="956.14" y="159.75" width="126.86" height="17.41" fill="#4f46e5"><title>2026 • .tsx: 22,914 LOC</title></rect>
+  <rect x="956.14" y="88.38" width="126.86" height="71.37" fill="#94a3b8"><title>2026 • Other: 93,904 LOC</title></rect>
+  <line x1="150.43" y1="378.0" x2="150.43" y2="383.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="150.43" y="398.0" text-anchor="middle" font-size="11" fill="#475569">2020</text>
+  <line x1="295.29" y1="378.0" x2="295.29" y2="383.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="295.29" y="398.0" text-anchor="middle" font-size="11" fill="#475569">2021</text>
+  <line x1="440.14" y1="378.0" x2="440.14" y2="383.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="440.14" y="398.0" text-anchor="middle" font-size="11" fill="#475569">2022</text>
+  <line x1="585.00" y1="378.0" x2="585.00" y2="383.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="585.00" y="398.0" text-anchor="middle" font-size="11" fill="#475569">2023</text>
+  <line x1="729.86" y1="378.0" x2="729.86" y2="383.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="729.86" y="398.0" text-anchor="middle" font-size="11" fill="#475569">2024</text>
+  <line x1="874.71" y1="378.0" x2="874.71" y2="383.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="874.71" y="398.0" text-anchor="middle" font-size="11" fill="#475569">2025</text>
+  <line x1="1019.57" y1="378.0" x2="1019.57" y2="383.0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="1019.57" y="398.0" text-anchor="middle" font-size="11" fill="#475569">2026</text>
+  <rect x="78.0" y="410.0" width="12" height="12" rx="3" fill="#2563eb"/>
+  <text x="96.0" y="420.0" font-size="12" fill="#334155"><tspan font-weight="600">.html</tspan> <tspan fill="#64748b">305k (27.1%)</tspan></text>
+  <rect x="280.8" y="410.0" width="12" height="12" rx="3" fill="#ea580c"/>
+  <text x="298.8" y="420.0" font-size="12" fill="#334155"><tspan font-weight="600">.java</tspan> <tspan fill="#64748b">232k (20.6%)</tspan></text>
+  <rect x="483.6" y="410.0" width="12" height="12" rx="3" fill="#16a34a"/>
+  <text x="501.6" y="420.0" font-size="12" fill="#334155"><tspan font-weight="600">.dart</tspan> <tspan fill="#64748b">184k (16.4%)</tspan></text>
+  <rect x="686.4" y="410.0" width="12" height="12" rx="3" fill="#9333ea"/>
+  <text x="704.4" y="420.0" font-size="12" fill="#334155"><tspan font-weight="600">.kt</tspan> <tspan fill="#64748b">75.0k (6.7%)</tspan></text>
+  <rect x="889.2" y="410.0" width="12" height="12" rx="3" fill="#e11d48"/>
+  <text x="907.2" y="420.0" font-size="12" fill="#334155"><tspan font-weight="600">.md</tspan> <tspan fill="#64748b">56.7k (5.0%)</tspan></text>
+  <rect x="78.0" y="434.0" width="12" height="12" rx="3" fill="#0891b2"/>
+  <text x="96.0" y="444.0" font-size="12" fill="#334155"><tspan font-weight="600">.json</tspan> <tspan fill="#64748b">45.5k (4.0%)</tspan></text>
+  <rect x="280.8" y="434.0" width="12" height="12" rx="3" fill="#ca8a04"/>
+  <text x="298.8" y="444.0" font-size="12" fill="#334155"><tspan font-weight="600">.ts</tspan> <tspan fill="#64748b">33.1k (2.9%)</tspan></text>
+  <rect x="483.6" y="434.0" width="12" height="12" rx="3" fill="#4f46e5"/>
+  <text x="501.6" y="444.0" font-size="12" fill="#334155"><tspan font-weight="600">.tsx</tspan> <tspan fill="#64748b">23.4k (2.1%)</tspan></text>
+  <rect x="686.4" y="434.0" width="12" height="12" rx="3" fill="#94a3b8"/>
+  <text x="704.4" y="444.0" font-size="12" fill="#334155"><tspan font-weight="600">Other</tspan> <tspan fill="#64748b">171k (15.2%)</tspan></text>
+</svg>

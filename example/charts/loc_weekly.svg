@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-label="Written LOC per Week" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <rect x="0.5" y="0.5" width="1119.0" height="429.0" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="34" font-size="18" font-weight="700" fill="#0f172a">Written LOC per Week</text>
+  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 1,125,786 total written LOC across 64 repos</text>
+  <line x1="78.0" y1="372.00" x2="1092.0" y2="372.00" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="68.0" y="376.00" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="78.0" y1="272.67" x2="1092.0" y2="272.67" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="276.67" text-anchor="end" font-size="11" fill="#64748b">100k</text>
+  <line x1="78.0" y1="173.33" x2="1092.0" y2="173.33" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="177.33" text-anchor="end" font-size="11" fill="#64748b">200k</text>
+  <line x1="78.0" y1="74.00" x2="1092.0" y2="74.00" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="68.0" y="78.00" text-anchor="end" font-size="11" fill="#64748b">300k</text>
+  <text x="18" y="223.0" text-anchor="middle" font-size="11" font-weight="600" fill="#64748b" transform="rotate(-90 18 223.0)">Written LOC</text>
+  <rect x="78.30" y="369.96" width="2.30" height="2.04" rx="0.0" fill="#2563eb"><title>2020-W15: 2,051</title></rect>
+  <rect x="81.20" y="370.18" width="2.30" height="1.82" rx="0.0" fill="#2563eb"><title>2020-W16: 1,828</title></rect>
+  <rect x="84.09" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W17: 437</title></rect>
+  <rect x="86.99" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W18: 902</title></rect>
+  <rect x="89.89" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W19: 87</title></rect>
+  <rect x="92.79" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W20: 421</title></rect>
+  <rect x="95.68" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W21: 348</title></rect>
+  <rect x="98.58" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W22: 631</title></rect>
+  <rect x="101.48" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W23: 76</title></rect>
+  <rect x="104.37" y="370.05" width="2.30" height="1.95" rx="0.0" fill="#2563eb"><title>2020-W24: 1,965</title></rect>
+  <rect x="107.27" y="370.86" width="2.30" height="1.14" rx="0.0" fill="#2563eb"><title>2020-W25: 1,144</title></rect>
+  <rect x="110.17" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W26: 720</title></rect>
+  <rect x="113.07" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W27: 220</title></rect>
+  <rect x="115.96" y="368.87" width="2.30" height="3.13" rx="0.0" fill="#2563eb"><title>2020-W28: 3,149</title></rect>
+  <rect x="118.86" y="370.32" width="2.30" height="1.68" rx="0.0" fill="#2563eb"><title>2020-W29: 1,696</title></rect>
+  <rect x="121.76" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W30: 801</title></rect>
+  <rect x="139.14" y="370.25" width="2.30" height="1.75" rx="0.0" fill="#2563eb"><title>2020-W36: 1,757</title></rect>
+  <rect x="142.04" y="369.82" width="2.30" height="2.18" rx="0.0" fill="#2563eb"><title>2020-W37: 2,192</title></rect>
+  <rect x="144.93" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W38: 184</title></rect>
+  <rect x="147.83" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W39: 172</title></rect>
+  <rect x="156.52" y="368.96" width="2.30" height="3.04" rx="0.0" fill="#2563eb"><title>2020-W42: 3,059</title></rect>
+  <rect x="162.32" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W44: 189</title></rect>
+  <rect x="173.91" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W48: 69</title></rect>
+  <rect x="182.60" y="366.89" width="2.30" height="5.11" rx="0.0" fill="#2563eb"><title>2020-W51: 5,146</title></rect>
+  <rect x="185.49" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W52: 291</title></rect>
+  <rect x="188.39" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2020-W53: 42</title></rect>
+  <rect x="194.19" y="360.86" width="2.30" height="11.14" rx="0.0" fill="#2563eb"><title>2021-W02: 11,211</title></rect>
+  <rect x="197.08" y="369.65" width="2.30" height="2.35" rx="0.0" fill="#2563eb"><title>2021-W03: 2,366</title></rect>
+  <rect x="199.98" y="370.80" width="2.30" height="1.20" rx="0.0" fill="#2563eb"><title>2021-W04: 1,207</title></rect>
+  <rect x="202.88" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W05: 461</title></rect>
+  <rect x="205.77" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W06: 488</title></rect>
+  <rect x="208.67" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W07: 309</title></rect>
+  <rect x="211.57" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W08: 121</title></rect>
+  <rect x="214.47" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W09: 745</title></rect>
+  <rect x="217.36" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W10: 123</title></rect>
+  <rect x="220.26" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W11: 256</title></rect>
+  <rect x="269.51" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W28: 112</title></rect>
+  <rect x="289.79" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W35: 815</title></rect>
+  <rect x="292.69" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W36: 204</title></rect>
+  <rect x="295.59" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W37: 444</title></rect>
+  <rect x="298.48" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W38: 413</title></rect>
+  <rect x="301.38" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W39: 509</title></rect>
+  <rect x="304.28" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W40: 208</title></rect>
+  <rect x="307.17" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W41: 86</title></rect>
+  <rect x="310.07" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W42: 132</title></rect>
+  <rect x="312.97" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W43: 593</title></rect>
+  <rect x="315.87" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W44: 84</title></rect>
+  <rect x="318.76" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W45: 326</title></rect>
+  <rect x="321.66" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W46: 7</title></rect>
+  <rect x="327.45" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W48: 20</title></rect>
+  <rect x="336.15" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W51: 274</title></rect>
+  <rect x="339.04" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2021-W52: 234</title></rect>
+  <rect x="341.94" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W01: 31</title></rect>
+  <rect x="347.73" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W03: 135</title></rect>
+  <rect x="356.43" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W06: 21</title></rect>
+  <rect x="359.32" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W07: 31</title></rect>
+  <rect x="362.22" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W08: 298</title></rect>
+  <rect x="365.12" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W09: 243</title></rect>
+  <rect x="368.01" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W10: 541</title></rect>
+  <rect x="373.81" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W12: 163</title></rect>
+  <rect x="379.60" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W14: 816</title></rect>
+  <rect x="382.50" y="370.21" width="2.30" height="1.79" rx="0.0" fill="#2563eb"><title>2022-W15: 1,807</title></rect>
+  <rect x="391.19" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W18: 72</title></rect>
+  <rect x="394.09" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W19: 3</title></rect>
+  <rect x="396.99" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W20: 42</title></rect>
+  <rect x="414.37" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W26: 40</title></rect>
+  <rect x="420.16" y="365.68" width="2.30" height="6.32" rx="0.0" fill="#2563eb"><title>2022-W28: 6,362</title></rect>
+  <rect x="440.44" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W35: 651</title></rect>
+  <rect x="443.34" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W36: 5</title></rect>
+  <rect x="449.13" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W38: 61</title></rect>
+  <rect x="463.62" y="370.78" width="2.30" height="1.22" rx="0.0" fill="#2563eb"><title>2022-W43: 1,226</title></rect>
+  <rect x="486.80" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2022-W51: 157</title></rect>
+  <rect x="492.59" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W01: 42</title></rect>
+  <rect x="501.28" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W04: 25</title></rect>
+  <rect x="512.87" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W08: 11</title></rect>
+  <rect x="515.77" y="370.38" width="2.30" height="1.62" rx="0.0" fill="#2563eb"><title>2023-W09: 1,633</title></rect>
+  <rect x="524.46" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W12: 1,011</title></rect>
+  <rect x="530.25" y="370.11" width="2.30" height="1.89" rx="0.0" fill="#2563eb"><title>2023-W14: 1,901</title></rect>
+  <rect x="541.84" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W18: 324</title></rect>
+  <rect x="553.43" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W22: 142</title></rect>
+  <rect x="570.81" y="368.89" width="2.30" height="3.11" rx="0.0" fill="#2563eb"><title>2023-W28: 3,133</title></rect>
+  <rect x="573.71" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W29: 867</title></rect>
+  <rect x="576.61" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W30: 318</title></rect>
+  <rect x="591.09" y="368.43" width="2.30" height="3.57" rx="0.0" fill="#2563eb"><title>2023-W35: 3,589</title></rect>
+  <rect x="593.99" y="366.90" width="2.30" height="5.10" rx="0.0" fill="#2563eb"><title>2023-W36: 5,139</title></rect>
+  <rect x="596.89" y="367.84" width="2.30" height="4.16" rx="0.0" fill="#2563eb"><title>2023-W37: 4,186</title></rect>
+  <rect x="599.79" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W38: 686</title></rect>
+  <rect x="602.68" y="369.37" width="2.30" height="2.63" rx="0.0" fill="#2563eb"><title>2023-W39: 2,648</title></rect>
+  <rect x="605.58" y="367.48" width="2.30" height="4.52" rx="0.0" fill="#2563eb"><title>2023-W40: 4,554</title></rect>
+  <rect x="608.48" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W41: 808</title></rect>
+  <rect x="611.37" y="369.67" width="2.30" height="2.33" rx="0.0" fill="#2563eb"><title>2023-W42: 2,348</title></rect>
+  <rect x="614.27" y="370.25" width="2.30" height="1.75" rx="0.0" fill="#2563eb"><title>2023-W43: 1,762</title></rect>
+  <rect x="617.17" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W44: 285</title></rect>
+  <rect x="622.96" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W46: 818</title></rect>
+  <rect x="625.86" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W47: 781</title></rect>
+  <rect x="628.76" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W48: 682</title></rect>
+  <rect x="631.65" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W49: 27</title></rect>
+  <rect x="634.55" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W50: 138</title></rect>
+  <rect x="640.35" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2023-W52: 342</title></rect>
+  <rect x="646.14" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W02: 280</title></rect>
+  <rect x="649.04" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W03: 101</title></rect>
+  <rect x="651.93" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W04: 560</title></rect>
+  <rect x="654.83" y="370.74" width="2.30" height="1.26" rx="0.0" fill="#2563eb"><title>2024-W05: 1,270</title></rect>
+  <rect x="657.73" y="370.00" width="2.30" height="2.00" rx="0.0" fill="#2563eb"><title>2024-W06: 2,017</title></rect>
+  <rect x="660.63" y="370.64" width="2.30" height="1.36" rx="0.0" fill="#2563eb"><title>2024-W07: 1,371</title></rect>
+  <rect x="663.52" y="370.91" width="2.30" height="1.09" rx="0.0" fill="#2563eb"><title>2024-W08: 1,095</title></rect>
+  <rect x="666.42" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W09: 828</title></rect>
+  <rect x="669.32" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W10: 200</title></rect>
+  <rect x="675.11" y="370.94" width="2.30" height="1.06" rx="0.0" fill="#2563eb"><title>2024-W12: 1,067</title></rect>
+  <rect x="678.01" y="367.20" width="2.30" height="4.80" rx="0.0" fill="#2563eb"><title>2024-W13: 4,835</title></rect>
+  <rect x="680.91" y="356.52" width="2.30" height="15.48" rx="0.0" fill="#2563eb"><title>2024-W14: 15,588</title></rect>
+  <rect x="683.80" y="369.98" width="2.30" height="2.02" rx="0.0" fill="#2563eb"><title>2024-W15: 2,036</title></rect>
+  <rect x="689.60" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W17: 721</title></rect>
+  <rect x="692.49" y="370.89" width="2.30" height="1.11" rx="0.0" fill="#2563eb"><title>2024-W18: 1,122</title></rect>
+  <rect x="695.39" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W19: 517</title></rect>
+  <rect x="698.29" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W20: 401</title></rect>
+  <rect x="701.19" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W21: 446</title></rect>
+  <rect x="704.08" y="368.73" width="2.30" height="3.27" rx="0.0" fill="#2563eb"><title>2024-W22: 3,292</title></rect>
+  <rect x="706.98" y="368.48" width="2.30" height="3.52" rx="0.0" fill="#2563eb"><title>2024-W23: 3,544</title></rect>
+  <rect x="709.88" y="364.12" width="2.30" height="7.88" rx="0.0" fill="#2563eb"><title>2024-W24: 7,937</title></rect>
+  <rect x="712.77" y="367.54" width="2.30" height="4.46" rx="0.0" fill="#2563eb"><title>2024-W25: 4,494</title></rect>
+  <rect x="715.67" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W26: 875</title></rect>
+  <rect x="718.57" y="370.16" width="2.30" height="1.84" rx="0.0" fill="#2563eb"><title>2024-W27: 1,850</title></rect>
+  <rect x="721.47" y="370.44" width="2.30" height="1.56" rx="0.0" fill="#2563eb"><title>2024-W28: 1,571</title></rect>
+  <rect x="724.36" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W29: 680</title></rect>
+  <rect x="727.26" y="114.98" width="2.30" height="257.02" rx="0.0" fill="#2563eb"><title>2024-W30: 258,742</title></rect>
+  <rect x="730.16" y="337.66" width="2.30" height="34.34" rx="0.0" fill="#2563eb"><title>2024-W31: 34,574</title></rect>
+  <rect x="733.05" y="351.81" width="2.30" height="20.19" rx="0.0" fill="#2563eb"><title>2024-W32: 20,324</title></rect>
+  <rect x="744.64" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W36: 118</title></rect>
+  <rect x="747.54" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W37: 392</title></rect>
+  <rect x="756.23" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W40: 340</title></rect>
+  <rect x="759.13" y="368.59" width="2.30" height="3.41" rx="0.0" fill="#2563eb"><title>2024-W41: 3,434</title></rect>
+  <rect x="762.03" y="370.95" width="2.30" height="1.05" rx="0.0" fill="#2563eb"><title>2024-W42: 1,060</title></rect>
+  <rect x="764.92" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W43: 939</title></rect>
+  <rect x="767.82" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W44: 71</title></rect>
+  <rect x="770.72" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W45: 91</title></rect>
+  <rect x="773.61" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W46: 695</title></rect>
+  <rect x="779.41" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W48: 203</title></rect>
+  <rect x="791.00" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2024-W52: 25</title></rect>
+  <rect x="799.69" y="370.86" width="2.30" height="1.14" rx="0.0" fill="#2563eb"><title>2025-W03: 1,146</title></rect>
+  <rect x="802.59" y="369.16" width="2.30" height="2.84" rx="0.0" fill="#2563eb"><title>2025-W04: 2,859</title></rect>
+  <rect x="805.48" y="368.57" width="2.30" height="3.43" rx="0.0" fill="#2563eb"><title>2025-W05: 3,457</title></rect>
+  <rect x="808.38" y="370.46" width="2.30" height="1.54" rx="0.0" fill="#2563eb"><title>2025-W06: 1,548</title></rect>
+  <rect x="811.28" y="360.92" width="2.30" height="11.08" rx="0.0" fill="#2563eb"><title>2025-W07: 11,156</title></rect>
+  <rect x="814.17" y="369.60" width="2.30" height="2.40" rx="0.0" fill="#2563eb"><title>2025-W08: 2,415</title></rect>
+  <rect x="817.07" y="369.72" width="2.30" height="2.28" rx="0.0" fill="#2563eb"><title>2025-W09: 2,296</title></rect>
+  <rect x="819.97" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W10: 581</title></rect>
+  <rect x="822.87" y="370.40" width="2.30" height="1.60" rx="0.0" fill="#2563eb"><title>2025-W11: 1,612</title></rect>
+  <rect x="825.76" y="370.74" width="2.30" height="1.26" rx="0.0" fill="#2563eb"><title>2025-W12: 1,272</title></rect>
+  <rect x="828.66" y="368.82" width="2.30" height="3.18" rx="0.0" fill="#2563eb"><title>2025-W13: 3,200</title></rect>
+  <rect x="831.56" y="211.70" width="2.30" height="160.30" rx="0.0" fill="#2563eb"><title>2025-W14: 161,376</title></rect>
+  <rect x="834.45" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W15: 994</title></rect>
+  <rect x="840.25" y="370.65" width="2.30" height="1.35" rx="0.0" fill="#2563eb"><title>2025-W17: 1,361</title></rect>
+  <rect x="843.15" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W18: 259</title></rect>
+  <rect x="848.94" y="370.66" width="2.30" height="1.34" rx="0.0" fill="#2563eb"><title>2025-W20: 1,353</title></rect>
+  <rect x="851.84" y="369.32" width="2.30" height="2.68" rx="0.0" fill="#2563eb"><title>2025-W21: 2,703</title></rect>
+  <rect x="854.73" y="369.17" width="2.30" height="2.83" rx="0.0" fill="#2563eb"><title>2025-W22: 2,850</title></rect>
+  <rect x="857.63" y="370.59" width="2.30" height="1.41" rx="0.0" fill="#2563eb"><title>2025-W23: 1,417</title></rect>
+  <rect x="860.53" y="369.15" width="2.30" height="2.85" rx="0.0" fill="#2563eb"><title>2025-W24: 2,867</title></rect>
+  <rect x="863.43" y="368.50" width="2.30" height="3.50" rx="0.0" fill="#2563eb"><title>2025-W25: 3,524</title></rect>
+  <rect x="866.32" y="370.82" width="2.30" height="1.18" rx="0.0" fill="#2563eb"><title>2025-W26: 1,186</title></rect>
+  <rect x="869.22" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W27: 828</title></rect>
+  <rect x="872.12" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W28: 529</title></rect>
+  <rect x="875.01" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W29: 2</title></rect>
+  <rect x="877.91" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W30: 4</title></rect>
+  <rect x="880.81" y="370.56" width="2.30" height="1.44" rx="0.0" fill="#2563eb"><title>2025-W31: 1,449</title></rect>
+  <rect x="883.71" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W32: 999</title></rect>
+  <rect x="886.60" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W33: 609</title></rect>
+  <rect x="889.50" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W34: 21</title></rect>
+  <rect x="892.40" y="370.60" width="2.30" height="1.40" rx="0.0" fill="#2563eb"><title>2025-W35: 1,410</title></rect>
+  <rect x="895.29" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W36: 616</title></rect>
+  <rect x="901.09" y="369.76" width="2.30" height="2.24" rx="0.0" fill="#2563eb"><title>2025-W38: 2,258</title></rect>
+  <rect x="903.99" y="369.62" width="2.30" height="2.38" rx="0.0" fill="#2563eb"><title>2025-W39: 2,397</title></rect>
+  <rect x="906.88" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W40: 687</title></rect>
+  <rect x="909.78" y="366.15" width="2.30" height="5.85" rx="0.0" fill="#2563eb"><title>2025-W41: 5,885</title></rect>
+  <rect x="912.68" y="355.66" width="2.30" height="16.34" rx="0.0" fill="#2563eb"><title>2025-W42: 16,450</title></rect>
+  <rect x="915.57" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W43: 104</title></rect>
+  <rect x="918.47" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W44: 822</title></rect>
+  <rect x="921.37" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W45: 970</title></rect>
+  <rect x="924.27" y="370.48" width="2.30" height="1.52" rx="0.0" fill="#2563eb"><title>2025-W46: 1,529</title></rect>
+  <rect x="927.16" y="365.62" width="2.30" height="6.38" rx="0.0" fill="#2563eb"><title>2025-W47: 6,426</title></rect>
+  <rect x="930.06" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W48: 805</title></rect>
+  <rect x="932.96" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W49: 220</title></rect>
+  <rect x="935.85" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W50: 37</title></rect>
+  <rect x="938.75" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2025-W51: 332</title></rect>
+  <rect x="941.65" y="366.18" width="2.30" height="5.82" rx="0.0" fill="#2563eb"><title>2025-W52: 5,864</title></rect>
+  <rect x="944.55" y="370.93" width="2.30" height="1.07" rx="0.0" fill="#2563eb"><title>2026-W01: 1,080</title></rect>
+  <rect x="947.44" y="368.25" width="2.30" height="3.75" rx="0.0" fill="#2563eb"><title>2026-W02: 3,774</title></rect>
+  <rect x="950.34" y="364.66" width="2.30" height="7.34" rx="0.0" fill="#2563eb"><title>2026-W03: 7,386</title></rect>
+  <rect x="953.24" y="368.39" width="2.30" height="3.61" rx="0.0" fill="#2563eb"><title>2026-W04: 3,638</title></rect>
+  <rect x="956.13" y="370.52" width="2.30" height="1.48" rx="0.0" fill="#2563eb"><title>2026-W05: 1,493</title></rect>
+  <rect x="959.03" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2026-W06: 992</title></rect>
+  <rect x="961.93" y="370.50" width="2.30" height="1.50" rx="0.0" fill="#2563eb"><title>2026-W07: 1,510</title></rect>
+  <rect x="964.83" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2026-W08: 866</title></rect>
+  <rect x="967.72" y="370.86" width="2.30" height="1.14" rx="0.0" fill="#2563eb"><title>2026-W09: 1,151</title></rect>
+  <rect x="970.62" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2026-W10: 233</title></rect>
+  <rect x="973.52" y="369.65" width="2.30" height="2.35" rx="0.0" fill="#2563eb"><title>2026-W11: 2,362</title></rect>
+  <rect x="976.41" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2026-W12: 46</title></rect>
+  <rect x="985.11" y="370.34" width="2.30" height="1.66" rx="0.0" fill="#2563eb"><title>2026-W15: 1,671</title></rect>
+  <rect x="988.00" y="367.51" width="2.30" height="4.49" rx="0.0" fill="#2563eb"><title>2026-W16: 4,517</title></rect>
+  <rect x="990.90" y="368.04" width="2.30" height="3.96" rx="0.0" fill="#2563eb"><title>2026-W17: 3,990</title></rect>
+  <rect x="993.80" y="371.00" width="2.30" height="1.00" rx="0.0" fill="#2563eb"><title>2026-W18: 492</title></rect>
+  <rect x="996.69" y="368.80" width="2.30" height="3.20" rx="0.0" fill="#2563eb"><title>2026-W19: 3,217</title></rect>
+  <rect x="999.59" y="362.64" width="2.30" height="9.36" rx="0.0" fill="#2563eb"><title>2026-W20: 9,425</title></rect>
+  <rect x="1002.49" y="366.70" width="2.30" height="5.30" rx="0.0" fill="#2563eb"><title>2026-W21: 5,340</title></rect>
+  <rect x="1005.39" y="362.17" width="2.30" height="9.83" rx="0.0" fill="#2563eb"><title>2026-W22: 9,893</title></rect>
+  <rect x="1008.28" y="362.78" width="2.30" height="9.22" rx="0.0" fill="#2563eb"><title>2026-W23: 9,282</title></rect>
+  <rect x="1011.18" y="359.05" width="2.30" height="12.95" rx="0.0" fill="#2563eb"><title>2026-W24: 13,035</title></rect>
+  <rect x="1014.08" y="367.19" width="2.30" height="4.81" rx="0.0" fill="#2563eb"><title>2026-W25: 4,847</title></rect>
+  <rect x="1016.97" y="367.36" width="2.30" height="4.64" rx="0.0" fill="#2563eb"><title>2026-W26: 4,672</title></rect>
+  <rect x="1019.87" y="368.81" width="2.30" height="3.19" rx="0.0" fill="#2563eb"><title>2026-W27: 3,213</title></rect>
+  <rect x="1022.77" y="367.83" width="2.30" height="4.17" rx="0.0" fill="#2563eb"><title>2026-W28: 4,202</title></rect>
+  <rect x="1025.67" y="369.31" width="2.30" height="2.69" rx="0.0" fill="#2563eb"><title>2026-W29: 2,706</title></rect>
+  <rect x="1028.56" y="370.98" width="2.30" height="1.02" rx="0.0" fill="#2563eb"><title>2026-W30: 1,027</title></rect>
+  <rect x="1031.46" y="360.36" width="2.30" height="11.64" rx="0.0" fill="#2563eb"><title>2026-W31: 11,715</title></rect>
+  <rect x="1034.36" y="330.90" width="2.30" height="41.10" rx="0.0" fill="#2563eb"><title>2026-W32: 41,375</title></rect>
+  <rect x="1037.25" y="354.66" width="2.30" height="17.34" rx="0.0" fill="#2563eb"><title>2026-W33: 17,454</title></rect>
+  <rect x="1040.15" y="370.04" width="2.30" height="1.96" rx="0.0" fill="#2563eb"><title>2026-W34: 1,972</title></rect>
+  <rect x="1043.05" y="367.62" width="2.30" height="4.38" rx="0.0" fill="#2563eb"><title>2026-W35: 4,414</title></rect>
+  <rect x="1045.95" y="359.18" width="2.30" height="12.82" rx="0.0" fill="#2563eb"><title>2026-W36: 12,903</title></rect>
+  <rect x="1048.84" y="368.04" width="2.30" height="3.96" rx="0.0" fill="#2563eb"><title>2026-W37: 3,988</title></rect>
+  <rect x="1051.74" y="362.08" width="2.30" height="9.92" rx="0.0" fill="#2563eb"><title>2026-W38: 9,990</title></rect>
+  <rect x="1054.64" y="367.36" width="2.30" height="4.64" rx="0.0" fill="#2563eb"><title>2026-W39: 4,676</title></rect>
+  <rect x="1057.53" y="364.80" width="2.30" height="7.20" rx="0.0" fill="#2563eb"><title>2026-W40: 7,244</title></rect>
+  <rect x="1060.43" y="360.52" width="2.30" height="11.48" rx="0.0" fill="#2563eb"><title>2026-W41: 11,561</title></rect>
+  <rect x="1063.33" y="367.79" width="2.30" height="4.21" rx="0.0" fill="#2563eb"><title>2026-W42: 4,240</title></rect>
+  <rect x="1066.23" y="362.43" width="2.30" height="9.57" rx="0.0" fill="#2563eb"><title>2026-W43: 9,635</title></rect>
+  <rect x="1069.12" y="369.14" width="2.30" height="2.86" rx="0.0" fill="#2563eb"><title>2026-W44: 2,879</title></rect>
+  <rect x="1072.02" y="364.45" width="2.30" height="7.55" rx="0.0" fill="#2563eb"><title>2026-W45: 7,603</title></rect>
+  <rect x="1074.92" y="363.35" width="2.30" height="8.65" rx="0.0" fill="#2563eb"><title>2026-W46: 8,707</title></rect>
+  <rect x="1077.81" y="342.75" width="2.30" height="29.25" rx="0.0" fill="#2563eb"><title>2026-W47: 29,444</title></rect>
+  <rect x="1080.71" y="352.02" width="2.30" height="19.98" rx="0.0" fill="#2563eb"><title>2026-W48: 20,114</title></rect>
+  <rect x="1083.61" y="359.48" width="2.30" height="12.52" rx="0.0" fill="#2563eb"><title>2026-W49: 12,605</title></rect>
+  <rect x="1086.51" y="336.83" width="2.30" height="35.17" rx="0.0" fill="#2563eb"><title>2026-W50: 35,407</title></rect>
+  <rect x="1089.40" y="354.94" width="2.30" height="17.06" rx="0.0" fill="#2563eb"><title>2026-W51: 17,179</title></rect>
+  <line x1="79.45" y1="372.0" x2="79.45" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="79.45" y="393.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">2020</text>
+  <line x1="192.44" y1="372.0" x2="192.44" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="192.44" y="393.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">2021</text>
+  <line x1="343.09" y1="372.0" x2="343.09" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="343.09" y="393.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">2022</text>
+  <line x1="493.74" y1="372.0" x2="493.74" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="493.74" y="393.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">2023</text>
+  <line x1="644.39" y1="372.0" x2="644.39" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="644.39" y="393.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">2024</text>
+  <line x1="795.04" y1="372.0" x2="795.04" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="795.04" y="393.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">2025</text>
+  <line x1="945.69" y1="372.0" x2="945.69" y2="378.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="945.69" y="393.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">2026</text>
+</svg>
