@@ -36,7 +36,7 @@ pub fn write_outputs(
         stats.repos_with_commits
     );
 
-    let files: Vec<(&str, String)> = vec![
+    let mut files: Vec<(&str, String)> = vec![
         (
             "loc_weekly.svg",
             render_bar_chart(
@@ -126,6 +126,39 @@ pub fn write_outputs(
         ),
     ];
 
+    if let Some(prs) = &stats.merged_prs {
+        let pr_range = match (&prs.first_merged_date, &prs.last_merged_date) {
+            (Some(a), Some(b)) => format!("{a} to {b}"),
+            _ => "no merged PRs".to_string(),
+        };
+        let pr_sub = format!(
+            "{} • {} • {} total merged PRs",
+            prs.author_description,
+            pr_range,
+            format_commas(prs.total_merged_prs)
+        );
+        files.push((
+            "prs_monthly.svg",
+            render_bar_chart(
+                &prs.prs_monthly,
+                "Merged PRs per Month",
+                &pr_sub,
+                "Merged PRs",
+                "#7c3aed",
+            ),
+        ));
+        files.push((
+            "prs_yearly.svg",
+            render_bar_chart(
+                &prs.prs_yearly,
+                "Merged PRs per Year",
+                &pr_sub,
+                "Merged PRs",
+                "#7c3aed",
+            ),
+        ));
+    }
+
     for (name, content) in files {
         let path = out_dir.join(name);
         fs::write(&path, content)
@@ -197,6 +230,17 @@ fn build_markdown_summary(stats: &AggregatedStats) -> String {
     let _ = writeln!(md, "![Commits per Year](./commits_yearly.svg)\n");
     let _ = writeln!(md, "![Commits per Month](./commits_monthly.svg)\n");
     let _ = writeln!(md, "![Commits per Week](./commits_weekly.svg)\n");
+
+    if let Some(prs) = &stats.merged_prs {
+        let _ = writeln!(md, "## Merged Pull Requests\n");
+        let _ = writeln!(
+            md,
+            "- **Total merged PRs:** {}\n",
+            format_commas(prs.total_merged_prs)
+        );
+        let _ = writeln!(md, "![Merged PRs per Year](./prs_yearly.svg)\n");
+        let _ = writeln!(md, "![Merged PRs per Month](./prs_monthly.svg)\n");
+    }
 
     if !stats.extensions.is_empty() {
         let _ = writeln!(md, "## Top Extensions\n");

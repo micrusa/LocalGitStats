@@ -73,6 +73,10 @@ pub struct Cli {
     #[arg(long)]
     pub report: bool,
 
+    /// Also fetch merged GitHub PR counts (monthly & yearly) via `gh api`
+    #[arg(long)]
+    pub merged_prs: bool,
+
     /// Hide the matched author email/name from generated charts and reports
     #[arg(long)]
     pub redact_author: bool,
