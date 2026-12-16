@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-label="Written LOC per Year" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
   <rect x="0.5" y="0.5" width="1119.0" height="429.0" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
   <text x="28" y="34" font-size="18" font-weight="700" fill="#0f172a">Written LOC per Year</text>
-  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 1,125,786 total written LOC across 64 repos</text>
+  <text x="28" y="54" font-size="12" fill="#64748b">local git profile • 2020-04-09 to 2026-12-16 • 823,187 total written LOC across 65 repos</text>
   <line x1="78.0" y1="372.00" x2="1092.0" y2="372.00" stroke="#cbd5e1" stroke-width="1"/>
   <text x="68.0" y="376.00" text-anchor="end" font-size="11" fill="#64748b">0</text>
   <line x1="78.0" y1="297.50" x2="1092.0" y2="297.50" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
@@ -17,16 +17,16 @@
   <text x="150.43" y="343.97" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">29.6k</text>
   <rect x="231.86" y="355.80" width="126.86" height="16.20" rx="3.0" fill="#2563eb"><title>2021: 21,743</title></rect>
   <text x="295.29" y="349.80" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">21.7k</text>
-  <rect x="376.71" y="362.53" width="126.86" height="9.47" rx="3.0" fill="#2563eb"><title>2022: 12,710</title></rect>
-  <text x="440.14" y="356.53" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">12.7k</text>
-  <rect x="521.57" y="343.54" width="126.86" height="28.46" rx="3.0" fill="#2563eb"><title>2023: 38,200</title></rect>
-  <text x="585.00" y="337.54" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">38.2k</text>
-  <rect x="666.43" y="89.12" width="126.86" height="282.88" rx="3.0" fill="#2563eb"><title>2024: 379,706</title></rect>
-  <text x="729.86" y="84.00" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">380k</text>
-  <rect x="811.29" y="176.23" width="126.86" height="195.77" rx="3.0" fill="#2563eb"><title>2025: 262,776</title></rect>
-  <text x="874.71" y="170.23" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">263k</text>
-  <rect x="956.14" y="88.10" width="126.86" height="283.90" rx="3.0" fill="#2563eb"><title>2026: 381,074</title></rect>
-  <text x="1019.57" y="84.00" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">381k</text>
+  <rect x="376.71" y="363.57" width="126.86" height="8.43" rx="3.0" fill="#2563eb"><title>2022: 11,311</title></rect>
+  <text x="440.14" y="357.57" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">11.3k</text>
+  <rect x="521.57" y="344.34" width="126.86" height="27.66" rx="3.0" fill="#2563eb"><title>2023: 37,129</title></rect>
+  <text x="585.00" y="338.34" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">37.1k</text>
+  <rect x="666.43" y="295.12" width="126.86" height="76.88" rx="3.0" fill="#2563eb"><title>2024: 103,193</title></rect>
+  <text x="729.86" y="289.12" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">103k</text>
+  <rect x="811.29" y="176.42" width="126.86" height="195.58" rx="3.0" fill="#2563eb"><title>2025: 262,520</title></rect>
+  <text x="874.71" y="170.42" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">263k</text>
+  <rect x="956.14" y="105.50" width="126.86" height="266.50" rx="3.0" fill="#2563eb"><title>2026: 357,714</title></rect>
+  <text x="1019.57" y="99.50" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">358k</text>
   <line x1="150.43" y1="372.0" x2="150.43" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
   <text x="150.43" y="392.0" text-anchor="middle" font-size="11" fill="#475569">2020</text>
   <line x1="295.29" y1="372.0" x2="295.29" y2="377.0" stroke="#cbd5e1" stroke-width="1"/>
